@@ -169,8 +169,8 @@ export default function Venue() {
   const sectionRef = useRef(null);
   const live = useOnScreen(sectionRef, { rootMargin: '12% 0px' });
   const { venue } = wedding;
-  // Only the events held here: an event with its own `venue` text is somewhere else.
-  const events = wedding.events.filter((event) => event.venue === undefined);
+  // Only the shown events held here: an event with its own `venue` text is somewhere else.
+  const events = wedding.events.filter((event) => event.show !== false && event.venue === undefined);
   const mapPending = !venue.mapsUrl;
   const venueName = cleanPlaceholder(venue.name);
 

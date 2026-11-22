@@ -60,13 +60,14 @@ When the link is shared, WhatsApp and other apps show the title, description and
 
 - Previews only work on the published address, not on `localhost`.
 - Apps remember old previews for a while. If you change the image or text and the old preview still shows, add `?v=2` to the end of the link when sharing.
+- When you replace `public/og-image.jpg`, also raise the `?v=` number after `og-image.jpg` in both image tags in `index.html`, so apps fetch the new picture instead of a remembered one.
 
 ## Before you publish
 
 - [ ] Replace every `[placeholder]` in `src/config/wedding.js` (see the table in the README).
 - [ ] Tap **Get Directions** on a phone and check that it opens Ashirwad Lawns.
 - [ ] Check every name and spelling against the printed card.
-- [ ] Add the photos.
+- [ ] Add the photos, and set `showGallery: true` in `wedding.js`.
 - [ ] Play the song on an Android phone and on an iPhone.
 - [ ] Run `npm run build && npm run preview` and check the site on a phone.
 

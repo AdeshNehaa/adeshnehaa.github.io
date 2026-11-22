@@ -281,6 +281,7 @@ body.nav-open { overflow: hidden; }
       gap: 0 1rem;
     }
     .navbar__item { display: flex; justify-content: center; }
+    .navbar__item:last-child:nth-child(odd) { grid-column: 1 / -1; } /* an odd last link sits centred under both columns */
     .navbar__link { min-height: 44px; }
   }
 }

@@ -4,7 +4,7 @@ A single-page wedding invitation built with React and Vite.
 
 - **Haldi** — Friday, 04 December 2026, 7:00 PM onwards
 - **Wedding** — Saturday, 05 December 2026, 4:15 PM (lunch 12:00 PM to 3:00 PM)
-- **Jagran Gondhal and Satyanarayan Puja** — Sunday, 06 December 2026
+- **Jagran Gondhal and Satyanarayan Puja** — Sunday, 06 December 2026 (card hidden for now)
 - **Venue** — Ashirwad Lawns, opposite Sahyadri College, Kalyan–Nagar Highway, Belhe, Tal. Junnar, Dist. Pune
 
 The site is a static build with no server and no database, so it can be hosted free on GitHub Pages.
@@ -55,9 +55,9 @@ Anything written in `[square brackets]` in the config is a placeholder. The site
 
 | What | Where in `wedding.js` |
 | --- | --- |
-| Time and place of the Sunday event (Jagran Gondhal) | `events[2].time`, `events[2].venue` |
+| Time and place of the Sunday event (Jagran Gondhal; its card is hidden while it has `show: false`) | `events[2].time`, `events[2].venue` |
 | Portraits of the couple | `couple.groom.photo`, `couple.bride.photo` |
-| Gallery photos | `gallery` |
+| Gallery photos | `gallery`, then set `showGallery: true` |
 | Wedding hashtag (optional) | `couple.hashtag` |
 
 Fields ending in `Native` hold the same detail in Marathi, copied from the printed card. They appear as a second line under the English. Leave one empty to hide it.
@@ -68,6 +68,8 @@ Each entry in `events` becomes one card. To add, remove or reorder events, edit 
 
 - `theme` picks the look: `'haldi'` (yellow and marigold), `'wedding'` (maroon and gold) or `'puja'` (champagne gold).
 - `dressCode` takes one line, or a list such as `['Men: Yellow kurta', 'Women: Yellow dress or saree']`.
+  `showDressCode: false` (just above the list) hides the Dress Code row on every card.
+- `show: false` hides a card for now; its details stay in the file.
 - `extras` adds rows to a card, for example the lunch timing.
 - An event is shown at the main venue unless it has its own `venue` text.
 - `start` and `end` are used only for the **Add to Calendar** button. Without them the calendar entry is an all-day one.

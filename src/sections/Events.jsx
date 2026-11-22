@@ -79,7 +79,7 @@ function EventCard({ event, venueName }) {
   const titleId = `events-${event.id}-title`;
   const date = getDateParts(event.date);
   const highlight = event.highlight || event.muhurat;
-  const dressLines = getDressLines(event.dressCode);
+  const dressLines = wedding.showDressCode === false ? [] : getDressLines(event.dressCode);
   const dressPending = dressLines.length === 1 && isPlaceholder(dressLines[0].wear);
   const extras = (event.extras || []).filter((extra) => extra && extra.label && extra.value);
   const ownVenue = typeof event.venue === 'string' ? event.venue.trim() : '';
@@ -236,7 +236,8 @@ function EventCard({ event, venueName }) {
 export default function Events() {
   const sectionRef = useRef(null);
   const live = useOnScreen(sectionRef, { rootMargin: '12% 0px' });
-  const { events, venue } = wedding;
+  const { venue } = wedding;
+  const events = wedding.events.filter((event) => event.show !== false);
 
   return (
     <section

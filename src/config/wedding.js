@@ -57,6 +57,9 @@ export const wedding = {
   //   extras     more rows on the card, e.g. { label: 'Lunch', value: '12:00 PM to 3:00 PM' }
   //   venue      leave out when the event is at the main venue below; set a text when it is elsewhere
   //   start/end  used only for "Add to Calendar"; without them the calendar entry is an all-day one
+  //   show       set to false to hide the card for now; its details stay here for later
+  // showDressCode: false hides the "Dress Code" row on every card (the dressCode lines stay below).
+  showDressCode: false,
   events: [
     {
       id: 'haldi',
@@ -90,6 +93,7 @@ export const wedding = {
     },
     {
       id: 'jagran-gondhal',
+      show: false, // hidden for now — set to true to show this card again
       name: 'Jagran Gondhal',
       nativeName: 'जागरण गोंधळ',
       date: '2026-12-06',
