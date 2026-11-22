@@ -50,9 +50,9 @@ jobs:
       - name: Build
         run: npm run build
         env:
-          # e.g. "/Aadesh-Neha-Wedding/" — empty + "/" for a user site or custom domain
+          # e.g. "/Adesh-Neha-Wedding/" — empty + "/" for a user site or custom domain
           BASE_PATH: ${{ steps.pages.outputs.base_path }}/
-          # e.g. "https://<user>.github.io/Aadesh-Neha-Wedding/" — used for social preview links
+          # e.g. "https://<user>.github.io/Adesh-Neha-Wedding/" — used for social preview links
           SITE_URL: ${{ steps.pages.outputs.base_url }}/
 
       - name: Upload the built site

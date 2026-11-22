@@ -1,9 +1,9 @@
 {
-  "name": "aadesh-neha-wedding",
+  "name": "adesh-neha-wedding",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Wedding invitation website for Aadesh & Neha — 05 December 2026",
+  "description": "Wedding invitation website for Adesh & Neha — 05 December 2026",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

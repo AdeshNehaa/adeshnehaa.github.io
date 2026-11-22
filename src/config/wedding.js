@@ -36,11 +36,11 @@ export const wedding = {
   ],
 
   couple: {
-    // `photo`: put a portrait in /public/gallery/ and set e.g. 'gallery/aadesh.jpg'.
+    // `photo`: put a portrait in /public/gallery/ and set e.g. 'gallery/adesh.jpg'.
     // Leave empty to show a decorative placeholder.
-    groom: { name: 'Aadesh', role: 'The Groom', photo: '' },
+    groom: { name: 'Adesh', role: 'The Groom', photo: '' },
     bride: { name: 'Neha', role: 'The Bride', photo: '' },
-    hashtag: '', // e.g. '#AadeshWedsNeha' — leave empty to hide
+    hashtag: '', // e.g. '#AdeshWedsNeha' — leave empty to hide
   },
 
   // Timezone of the venue. All dates below are local venue time.
@@ -84,7 +84,7 @@ export const wedding = {
       end: '2026-12-05T21:00:00+05:30',
       theme: 'wedding',
       description:
-        'With the blessings of the elders and the sacred fire as our witness, Aadesh & Neha begin their journey together.',
+        'With the blessings of the elders and the sacred fire as our witness, Adesh & Neha begin their journey together.',
       extras: [{ icon: 'lunch', label: 'Lunch', value: '12:00 PM to 3:00 PM', native: 'स्नेह भोजन' }],
       dressCode: ['Women: Nauvari saree', 'Men: Kurta'],
     },
@@ -151,7 +151,7 @@ export const wedding = {
     heroInvite:
       'Together with their families, request the honour of your presence to celebrate their wedding',
     introText:
-      'Two hearts, two families and one beautiful beginning. As Aadesh and Neha step into this new chapter of life, we would be delighted to have you with us to shower your blessings and share in our joy.',
+      'Two hearts, two families and one beautiful beginning. As Adesh and Neha step into this new chapter of life, we would be delighted to have you with us to shower your blessings and share in our joy.',
     familiesIntro:
       'With heartfelt joy, our families come together to welcome you to this auspicious celebration.',
     closingTitle: 'Your presence is our blessing',
@@ -159,12 +159,15 @@ export const wedding = {
       'We request the pleasure of your company to bless the couple and make this celebration complete. Kindly join us with your family and loved ones.',
     closingBlessing: '॥ शुभं भवतु ॥', // traditional closing blessing — leave empty to hide
     closingSignoff: 'With love and warm regards',
-    closingFrom: 'The Families of Aadesh & Neha',
+    closingFrom: 'The Families of Adesh & Neha',
   },
 
   // Gallery: leave `src` empty to show a decorative placeholder tile.
   // To add photos, put them in /public/gallery/ and set src to
   // 'gallery/your-photo.jpg' (relative, no leading slash).
+  // showGallery: false hides the Photo Gallery section and its menu link.
+  //              Set it to true once the photos are added.
+  showGallery: false,
   gallery: [
     { src: '', alt: 'Couple photo placeholder 1', caption: 'Photo coming soon' },
     { src: '', alt: 'Couple photo placeholder 2', caption: 'Photo coming soon' },

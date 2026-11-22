@@ -4,8 +4,8 @@ import react from '@vitejs/plugin-react';
 /**
  * Base path
  *   GitHub Pages serves a project site from https://<user>.github.io/<repo>/.
- *   The deploy workflow passes BASE_PATH (e.g. "/Aadesh-Neha-Wedding/") and
- *   SITE_URL (e.g. "https://<user>.github.io/Aadesh-Neha-Wedding/").
+ *   The deploy workflow passes BASE_PATH (e.g. "/Adesh-Neha-Wedding/") and
+ *   SITE_URL (e.g. "https://<user>.github.io/Adesh-Neha-Wedding/").
  *   Without them the build uses relative paths ("./"), which works from any folder.
  */
 const withSlash = (value) => (value.endsWith('/') ? value : `${value}/`);

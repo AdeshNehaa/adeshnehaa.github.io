@@ -17,6 +17,9 @@ const MENU_ID = 'navbar-menu';
 const DESKTOP_QUERY = '(min-width: 1024px)';
 const hasObserver = () => typeof window !== 'undefined' && 'IntersectionObserver' in window;
 
+/** Menu links, without the gallery while it is switched off (`showGallery: false` in the config). */
+const NAV = wedding.nav.filter(({ id }) => id !== 'gallery' || wedding.showGallery !== false);
+
 /** First letter of a name (grapheme-aware, so it also works for Devanagari names). */
 function initialOf(name) {
   const text = String(name ?? '').trim();
@@ -41,7 +44,8 @@ export default function Navbar() {
   const toggleRef = useRef(null);
   const sentinelRef = useRef(null);
 
-  const { couple, nav } = wedding;
+  const { couple } = wedding;
+  const nav = NAV;
   const groomName = couple.groom.name;
   const brideName = couple.bride.name;
 

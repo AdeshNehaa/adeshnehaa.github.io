@@ -1,4 +1,4 @@
-# Aadesh & Neha — Wedding Invitation Website
+# Adesh & Neha — Wedding Invitation Website
 
 A single-page wedding invitation built with React and Vite.
 
@@ -79,9 +79,11 @@ Each entry in `events` becomes one card. To add, remove or reorder events, edit 
 
    ```js
    gallery: [
-     { src: 'gallery/photo-1.jpg', alt: 'Aadesh and Neha at their engagement', caption: 'Engagement' },
+     { src: 'gallery/photo-1.jpg', alt: 'Adesh and Neha at their engagement', caption: 'Engagement' },
    ],
    ```
+
+3. Set `showGallery: true` in `wedding.js`. While it is `false`, the Photo Gallery section and its menu link are hidden.
 
 Write paths without a leading slash (`gallery/photo-1.jpg`, not `/gallery/photo-1.jpg`).
 

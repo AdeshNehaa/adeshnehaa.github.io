@@ -44,7 +44,7 @@ export default function App() {
           <Events />
           <Families />
           <Venue />
-          <Gallery />
+          {wedding.showGallery !== false && <Gallery />}
           <Closing />
         </main>
         <Footer />

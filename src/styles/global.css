@@ -22,7 +22,7 @@
   /* 'Cinzel' is loaded with digits only (see index.html): clear numerals, Marcellus letters */
   --font-display: 'Cinzel', 'Marcellus', 'Cormorant Garamond', Georgia, serif;
   --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
-  --font-script: 'Great Vibes', 'Cormorant Garamond', Georgia, serif; /* no generic `cursive`: that is Comic Sans on Windows */
+  --font-script: 'Allura', 'Cormorant Garamond', Georgia, serif; /* no generic `cursive`: that is Comic Sans on Windows */
   --font-deva: 'Tiro Devanagari Hindi', 'Noto Serif Devanagari', serif;
 
   --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem;

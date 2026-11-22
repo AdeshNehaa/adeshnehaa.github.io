@@ -28,7 +28,7 @@ const ARCH_CLIP = { clipPath: 'url(#couple-arch-clip)', WebkitClipPath: 'url(#co
 const plain = (value) => (isPlaceholder(value) ? cleanPlaceholder(value) : value);
 
 /** Rough width, in em, of a name set in the script face — lets the CSS keep unusually long names inside their column. */
-const scriptEm = (name = '') => 0.7 + 0.36 * Array.from(name).length;
+const scriptEm = (name = '') => 0.7 + 0.42 * Array.from(name).length;
 
 /** Shared <defs>: the arch scaled to a 1 × 1 box for clipping, and the gold gradient of the frame. */
 function ArchDefs() {

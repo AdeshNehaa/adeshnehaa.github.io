@@ -4,7 +4,7 @@ GitHub Pages hosts the site free. A GitHub Actions workflow ([`.github/workflows
 
 ## One-time setup
 
-1. **Create a repository** on GitHub, for example `Aadesh-Neha-Wedding`.
+1. **Create a repository** on GitHub, for example `Adesh-Neha-Wedding`.
    GitHub Pages is free for public repositories. Private repositories need a paid plan.
 
 2. **Push the code** from the project folder:

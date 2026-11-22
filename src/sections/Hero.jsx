@@ -17,7 +17,7 @@ function splitDate(text = '') {
 }
 
 /** Rough width, in em, of a name set in the script face — lets the CSS keep unusually long names inside the card. */
-const scriptEm = (name = '') => 0.7 + 0.36 * Array.from(isPlaceholder(name) ? cleanPlaceholder(name) : name).length;
+const scriptEm = (name = '') => 0.7 + 0.42 * Array.from(isPlaceholder(name) ? cleanPlaceholder(name) : name).length;
 
 /**
  * Hero — the first thing seen once the invitation is opened.
